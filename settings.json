@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "smpaaaaaa.aternos.me",
-    "port": 35785,
+    "ip": "",
+    "port": ,
     "version": "",
     "try-creative": false
   },
